@@ -1,0 +1,48 @@
+# Node / front-end artefacts (if you add UI)
+node_modules/
+dist/
+build/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# .NET / C#
+bin/
+obj/
+
+# Containers
+*.tar
+*.tar.gz
+
+# Logs
+*.log
+logs/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# IDEs & editors
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Local config
+*.local.json
+*.local.yml
+*.local.yaml
+*.local.env
+.env
+.env.*
+*.secrets.json
+*.private.*
+
+# Bicep / deployment artefacts
+*.bicep.parameters.json
+*.whatif.json

@@ -1,0 +1,7 @@
+{
+  "environmentName": "dev",
+  "location": "uksouth",
+  "resourceGroup": "rg-aca-dev",
+  "acrName": "exampleacr",
+  "containerAppName": "aca-sample-api"
+}
